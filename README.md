@@ -1,4 +1,3 @@
-# Crop-Recommendation-System-Using-ANN-Optuna
 # 🌱 Crop Recommendation System Using Artificial Neural Network (ANN) and Optuna
 
 ## 🎯 1. Problem Statement
